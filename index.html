@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7efff">
+  <meta name="description" content="Un pequeño universo hecho para Michi, con todo mi amor.">
+  <title>365 días contigo ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="floating-hearts" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio">para Michi <span>♡</span></a>
+    <button class="music-toggle" id="musicToggle" aria-label="Reproducir música">
+      <span class="music-icon">♫</span><span id="musicLabel">Nuestra canción</span>
+    </button>
+    <audio id="backgroundMusic" loop preload="none">
+      <source src="assets/cancion.mp3" type="audio/mpeg">
+    </audio>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <div class="hero-glow"></div>
+      <p class="eyebrow">8 DE DICIEMBRE DE 2025 · NUESTRO PRIMER AÑO</p>
+      <div class="hero-heart" aria-hidden="true">♡</div>
+      <h1>365 días<br><em>contigo</em></h1>
+      <p class="hero-subtitle">Una pequeña colección de recuerdos, sonrisas y todo el amor que tengo por ti.</p>
+      <p class="for-you">Para mi princesa hermosa, Michi.</p>
+      <a class="primary-button" href="#historia">Abrir nuestro pequeño mundo <span>♡</span></a>
+      <div class="scroll-note">desliza despacito ↓</div>
+    </section>
+
+    <section class="section intro-section" id="historia">
+      <div class="section-heading">
+        <p class="eyebrow">CAPÍTULO UNO</p>
+        <h2>Y pensar que<br><em>todo comenzó...</em></h2>
+        <p>Antes de llegar hasta aquí, hubo un primer mensaje, unas primeras risas y dos personas que poco a poco se volvieron hogar.</p>
+      </div>
+      <div class="memory-feature">
+        <div class="photo-frame large-frame">
+          <img src="assets/foto-comienzo.jpg" alt="Un recuerdo de nuestros comienzos" onerror="this.parentElement.classList.add('empty-photo')">
+          <span class="photo-placeholder">Pon aquí una foto de sus comienzos ♡</span>
+        </div>
+        <div class="memory-caption">
+          <span class="tiny-heart">✦</span>
+          <p class="handwritten">Nuestro comienzo favorito.</p>
+          <small>8 de diciembre de 2025</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section timeline-section">
+      <div class="section-heading centered">
+        <p class="eyebrow">PEQUEÑOS GRANDES MOMENTOS</p>
+        <h2>Nuestra <em>historia</em></h2>
+        <p>Un año no cabe en unas cuantas fotografías, pero aquí guardé algunos pedacitos.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-dot">♡</div>
+          <div class="timeline-card">
+            <div class="photo-frame"><img src="assets/recuerdo-1.jpg" alt="Recuerdo uno" onerror="this.parentElement.classList.add('empty-photo')"><span class="photo-placeholder">Añade una foto</span></div>
+            <div class="timeline-copy"><span class="date-label">EL PRINCIPIO</span><h3>Cuando empezamos a ser nosotros</h3><p>Escribe aquí qué recuerdas de esos primeros días.</p></div>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-dot">♡</div>
+          <div class="timeline-card reverse">
+            <div class="photo-frame"><img src="assets/recuerdo-2.jpg" alt="Recuerdo dos" onerror="this.parentElement.classList.add('empty-photo')"><span class="photo-placeholder">Añade una foto</span></div>
+            <div class="timeline-copy"><span class="date-label">NUESTRA COMPLICIDAD</span><h3>Kaori y Kousei</h3><p>«Eres la Kaori de mi Kousei». Y todavía lo pienso.</p></div>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-dot">♡</div>
+          <div class="timeline-card">
+            <div class="photo-frame"><img src="assets/recuerdo-3.jpg" alt="Recuerdo tres" onerror="this.parentElement.classList.add('empty-photo')"><span class="photo-placeholder">Añade una foto</span></div>
+            <div class="timeline-copy"><span class="date-label">NUESTROS DÍAS</span><h3>Las pequeñas cosas</h3><p>Esas conversaciones que podrían durar horas y que nunca quiero olvidar.</p></div>
+          </div>
+        </article>
+      </div>
+      <p class="edit-hint">Puedes cambiar estos textos y añadir todos los recuerdos que quieras en <strong>script.js</strong>.</p>
+    </section>
+
+    <section class="section gallery-section">
+      <div class="section-heading centered">
+        <p class="eyebrow">NUESTRO PEQUEÑO ÁLBUM</p>
+        <h2>Un montón de <em>nosotros</em></h2>
+        <p>Fotografías que guardan momentos que me hacen sonreír.</p>
+      </div>
+      <div class="gallery">
+        <figure class="gallery-card tilt-left"><img src="assets/foto-1.jpg" alt="Foto de ustedes" onerror="this.parentElement.classList.add('empty-gallery')"><figcaption>Un recuerdo bonito ♡</figcaption><span class="photo-placeholder">Foto 1</span></figure>
+        <figure class="gallery-card tilt-right"><img src="assets/foto-2.jpg" alt="Foto de ustedes" onerror="this.parentElement.classList.add('empty-gallery')"><figcaption>Mi persona favorita</figcaption><span class="photo-placeholder">Foto 2</span></figure>
+        <figure class="gallery-card tilt-left"><img src="assets/foto-3.jpg" alt="Foto de ustedes" onerror="this.parentElement.classList.add('empty-gallery')"><figcaption>Otro pedacito de felicidad</figcaption><span class="photo-placeholder">Foto 3</span></figure>
+        <figure class="gallery-card tilt-right"><img src="assets/foto-4.jpg" alt="Foto de ustedes" onerror="this.parentElement.classList.add('empty-gallery')"><figcaption>Y los que nos faltan...</figcaption><span class="photo-placeholder">Foto 4</span></figure>
+      </div>
+    </section>
+
+    <section class="section video-section">
+      <div class="section-heading centered">
+        <p class="eyebrow">UN RATITO PARA VOLVER A VIVIRLO</p>
+        <h2>En movimiento, <em>como nuestros recuerdos</em></h2>
+        <p>También guardé espacio para esos videos que merecen volver a reproducirse.</p>
+      </div>
+      <div class="video-grid">
+        <video controls playsinline poster="assets/video-poster-1.jpg">
+          <source src="assets/video-1.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video>
+        <video controls playsinline poster="assets/video-poster-2.jpg">
+          <source src="assets/video-2.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video>
+      </div>
+      <p class="edit-hint">Los videos deben estar en formato MP4. Puedes reemplazar los archivos de ejemplo conservando sus nombres.</p>
+    </section>
+
+    <section class="section messages-section">
+      <div class="section-heading centered">
+        <p class="eyebrow">COSITAS QUE QUIERO GUARDAR</p>
+        <h2>Conversaciones que <em>atesoro</em></h2>
+        <p>Hay mensajes que uno quisiera poder enmarcar. Aquí van algunos de los nuestros.</p>
+      </div>
+      <div class="chat-gallery">
+        <div class="chat-card"><img src="assets/chat-1.jpg" alt="Captura de una conversación especial" onerror="this.parentElement.classList.add('empty-chat')"><span class="photo-placeholder">Captura especial 1</span><p>Una conversación que siempre me hará sonreír.</p></div>
+        <div class="chat-card"><img src="assets/chat-2.jpg" alt="Captura de una conversación especial" onerror="this.parentElement.classList.add('empty-chat')"><span class="photo-placeholder">Captura especial 2</span><p>De esas cosas que solo nosotros entendemos.</p></div>
+      </div>
+      <p class="privacy-note">Un recordatorio: elige capturas que ambos estén cómodos compartiendo. Puedes recortar nombres o datos privados.</p>
+    </section>
+
+    <section class="section envelopes-section">
+      <div class="section-heading centered">
+        <p class="eyebrow">ABRE SOLO CUANDO QUIERAS</p>
+        <h2>Unas palabras <em>para ti</em></h2>
+        <p>Pequeños sobres con mensajes que puedes abrir cuando necesites un abrazo mío.</p>
+      </div>
+      <div class="envelope-grid">
+        <button class="envelope" data-message="Aunque estemos lejos, siempre encuentro una forma de sentirte cerquita. Te mando un abrazo enorme, mi princesa. ♡"><span class="envelope-art">✉</span><strong>Cuando me extrañes</strong><small>toca para abrir</small></button>
+        <button class="envelope" data-message="Amo tu forma de ser, tu manera de mirar el mundo, tus ocurrencias, tu ternura y todas esas pequeñas cosas que te hacen ser tú. No necesito que seas perfecta para amarte. ♡"><span class="envelope-art">✉</span><strong>Cuando dudes de ti</strong><small>toca para abrir</small></button>
+        <button class="envelope" data-message="Quiero conocer muchos lugares contigo, compartir más risas, tener más citas y seguir construyendo una historia que sea nuestra. Esto apenas comienza. ♡"><span class="envelope-art">✉</span><strong>Cuando pienses en el futuro</strong><small>toca para abrir</small></button>
+        <button class="envelope" data-message="Gracias por estar, por escucharme, por acompañarme y por ser parte de mi vida. Te amo muchísimo, Michi. Muak. ♡"><span class="envelope-art">✉</span><strong>Cuando necesites amor</strong><small>toca para abrir</small></button>
+      </div>
+    </section>
+
+    <section class="section letter-section">
+      <div class="letter-paper">
+        <p class="eyebrow">EL MENSAJE QUE GUARDÉ PARA EL FINAL</p>
+        <div class="letter-seal">♡</div>
+        <h2>Mi princesa hermosa,</h2>
+        <p class="letter-intro">Hay cosas que prefiero decirte con calma, y otras que quiero que puedas volver a leer cuando quieras.</p>
+        <button class="primary-button" id="openLetter">Abrir mi carta <span>♡</span></button>
+        <div class="letter-content" id="letterContent" hidden>
+          <p>Hola, mi princesa hermosa. ¿Cómo estás? ¡Yo estoy muy feliz!</p>
+          <p>Ya cumplimos un año de relación y eso me emociona mucho. ¿Recuerdas cuando nos daba pena decirnos algunas cosas de pareja? Ahora míranos, podemos decirnos casi cualquier cosa con tanta naturalidad...</p>
+          <p>Ya un año. Un año que ha estado lleno de muchos momentos lindos. Con sus obstáculos, sí, pero siempre cruzándolos tomados de la mano con la firmeza de nuestro amor.</p>
+          <p>A veces no dimensiono lo importante que eres para mí, las sonrisas que antes de conocerte no pensé que saldrían. Tantos días en los que mi sentido de vida se esfumaba y tú lo devolvías con tus brillantes ojos. Tantas noches en las que, entre lágrimas, solo podía resignarme a vivir una vida que me resultaba incómoda, hasta que llegó mi luz. Una luz que decidí llamar "Michi". Es gracioso, porque suena como apodo de gato, pero sé que a ti te gusta.</p>
+          <p>"Eres la Kaori de mi Kousei", ¿recuerdas cuando te lo dije? De verdad lo pensaba y aún me siento así. Aunque fui muy torpe para disimularlo, aquella vez quise ponerme la foto de Kousei a propósito para que pareciera un tipo de match, porque tú tenías la foto de Kaori. Así como en el anime, tú me diste una forma distinta de ver mi vida, de colorear las cosas que veía con un gris intenso que no se quería ir. Me motivaste a levantarme cuando yo creía que no había más que oscuridad en el camino. Desde ese apoyo que me diste en el fandub que con tanta emoción estaba haciendo, supe que ibas a ser alguien muy importante para mí.</p>
+          <p>Ahora no me importa si hay oscuridad en el camino. Porque sé que estoy acompañado de una chica maravillosa y preciosa, que no me dejará abandonado en un calabozo.</p>
+          <p>A veces siento que la desesperanza vuelve, pero basta con ver una foto tuya para recordar todas las cosas bonitas que todavía quiero vivir. Y entonces vuelvo a tener ganas de comerme el mundo.</p>
+          <p>Te amo mucho, mi amor, de verdad que me haces muy feliz. Nunca dejes que los obstáculos te hagan pensar que estás haciendo algo mal, porque mi vida sin ti sería desastrosa. Ahorita es desastrosa, pero hermosamente desastrosa.</p>
+          <p class="letter-signoff">Muak.<br><strong>Daniel.</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-section section">
+      <div class="final-sparkle">✧</div>
+      <p class="eyebrow">8 · 12 · 2025 — PARA SIEMPRE EN MI CORAZÓN</p>
+      <h2>Y esto apenas <em>comienza...</em></h2>
+      <p>Gracias por este primer año, mi Michi. Quiero seguir creando recuerdos contigo, uno por uno.</p>
+      <div class="big-heart">♡</div>
+      <p class="signature">Te amo, princesa.</p>
+      <p class="small-signature">Con amor, Daniel.</p>
+    </section>
+  </main>
+
+  <footer>Hecho con amor, para una persona muy especial. ♡</footer>
+
+  <div class="modal" id="messageModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModal" aria-label="Cerrar">×</button>
+      <div class="modal-heart">♡</div>
+      <p id="modalMessage"></p>
+      <span class="modal-muak">muak ♡</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
