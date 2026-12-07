@@ -1,6 +1,6 @@
 # 365 días contigo — web de aniversario
 
-Una página romántica y adaptable a celulares para el primer aniversario de Daniel y Michi.
+Una página romántica y adaptable a celulares para el primer aniversario.
 
 ## Archivos
 - `index.html`: estructura y contenido de la página.
